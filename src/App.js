@@ -1,23 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
-
+import Heropage from './components/Heropage';
+import Latest_Release from './components/Latest_Release';
+import Drama_shows from './components/Drama_shows';
+import Trending_sports from './components/Trending_sports';
+import Footer from './components/Footer';
+import Main_HeroPage from './components/Main_HeroPage';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="bg-black overflow-hidden" >
+     <Main_HeroPage/>
+     <Latest_Release/>
+     <Drama_shows/>
+     <Trending_sports/>
+     <Footer/>
     </div>
   );
 }
